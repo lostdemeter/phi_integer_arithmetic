@@ -155,4 +155,4 @@ After this implementation, the entire forward pass uses only:
 
 ## License
 
-MIT
+GPLv3
